@@ -38,4 +38,6 @@ python main.py
 - SQL CRUD Operations
 ## Project Screenshots
 
-![Student Records](images/student_records.png)
+![Student Records](images/Studentrecord2.png)
+
+![Student Management System](images/studentrecord.png)
