@@ -41,3 +41,8 @@ python main.py
 ![Student Records](images/Studentrecord2.png)
 
 ![Student Management System](images/studentrecord.png)
+### Student Records
+<img src="images/Studentrecord2.png" width="600">
+
+### Student Management System
+<img src="images/studentrecord.png" width="600">
