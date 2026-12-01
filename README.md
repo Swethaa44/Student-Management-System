@@ -36,3 +36,6 @@ python main.py
 - Loops
 - SQLite Database
 - SQL CRUD Operations
+## Project Screenshots
+
+![Student Records](images/student_records.png)
